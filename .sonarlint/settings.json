@@ -1,0 +1,12 @@
+{
+    "sonarlint.connectedMode.project": {
+        "branchName": "main"
+    },
+    "sonarlint.rules": {
+        "python:S139": { "level": "on" },
+        "python:FunctionComplexity": { "level": "on" },
+        "python:S107": { "level": "on", "parameters": { "max": "6" } },
+        "python:S3776": { "level": "on", "parameters": { "threshold": "10" } },
+        "python:S6663": { "level": "off" }
+    }
+}

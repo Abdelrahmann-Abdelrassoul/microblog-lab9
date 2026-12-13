@@ -1,0 +1,406 @@
+************* Module app
+app/__init__.py:69:4: C0415: Import outside toplevel (app.errors.bp) (import-outside-toplevel)
+app/__init__.py:70:4: C0415: Import outside toplevel (app.auth.bp) (import-outside-toplevel)
+app/__init__.py:71:4: C0415: Import outside toplevel (app.main.bp) (import-outside-toplevel)
+app/__init__.py:72:4: C0415: Import outside toplevel (app.cli.bp) (import-outside-toplevel)
+app/__init__.py:73:4: C0415: Import outside toplevel (app.api.bp) (import-outside-toplevel)
+app/__init__.py:83:0: C0413: Import "from app import models" should be placed at the top of the module (wrong-import-position)
+app/__init__.py:83:0: C0412: Imports from package app are not grouped (ungrouped-imports)
+************* Module app.cli
+app/cli.py:38:0: W0622: Redefining built-in 'compile' (redefined-builtin)
+app/cli.py:12:4: W0107: Unnecessary pass statement (unnecessary-pass)
+************* Module app.email
+app/email.py:8:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/email.py:13:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/email.py:13:0: R0913: Too many arguments (7/5) (too-many-arguments)
+app/email.py:13:0: R0917: Too many positional arguments (7/5) (too-many-positional-arguments)
+app/email.py:25:21: W0212: Access to a protected member _get_current_object of a client class (protected-access)
+************* Module app.models
+app/models.py:20:0: C0115: Missing class docstring (missing-class-docstring)
+app/models.py:22:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:27:8: C0200: Consider using enumerate instead of iterating with range and len (consider-using-enumerate)
+app/models.py:34:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:35:8: W0212: Access to a protected member _changes of a client class (protected-access)
+app/models.py:42:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:43:19: W0212: Access to a protected member _changes of a client class (protected-access)
+app/models.py:46:19: W0212: Access to a protected member _changes of a client class (protected-access)
+app/models.py:49:19: W0212: Access to a protected member _changes of a client class (protected-access)
+app/models.py:52:8: W0212: Access to a protected member _changes of a client class (protected-access)
+app/models.py:55:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:64:0: C0115: Missing class docstring (missing-class-docstring)
+app/models.py:64:0: R0205: Class 'PaginatedAPIMixin' inherits from object, can be safely removed from bases in python3 (useless-object-inheritance)
+app/models.py:66:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:64:0: R0903: Too few public methods (1/2) (too-few-public-methods)
+app/models.py:99:0: C0115: Missing class docstring (missing-class-docstring)
+app/models.py:133:15: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+app/models.py:135:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:138:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:141:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:145:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:149:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:153:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:157:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:162:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:167:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:182:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:188:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:192:15: W0718: Catching too general exception Exception (broad-exception-caught)
+app/models.py:188:4: R1710: Either all return statements in a function should return an expression, or none of them should. (inconsistent-return-statements)
+app/models.py:196:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:203:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:210:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:218:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:222:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:227:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:232:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:253:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:260:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:270:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:275:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:99:0: R0904: Too many public methods (22/20) (too-many-public-methods)
+app/models.py:284:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:284:14: W0622: Redefining built-in 'id' (redefined-builtin)
+app/models.py:288:0: C0115: Missing class docstring (missing-class-docstring)
+app/models.py:301:15: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+app/models.py:304:0: C0115: Missing class docstring (missing-class-docstring)
+app/models.py:322:15: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+app/models.py:304:0: R0903: Too few public methods (1/2) (too-few-public-methods)
+app/models.py:325:0: C0115: Missing class docstring (missing-class-docstring)
+app/models.py:335:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:325:0: R0903: Too few public methods (1/2) (too-few-public-methods)
+app/models.py:339:0: C0115: Missing class docstring (missing-class-docstring)
+app/models.py:348:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/models.py:355:4: C0116: Missing function or method docstring (missing-function-docstring)
+************* Module app.search
+app/search.py:5:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/search.py:14:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/search.py:20:0: C0116: Missing function or method docstring (missing-function-docstring)
+************* Module app.tasks
+app/tasks.py:29:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/tasks.py:53:11: W0718: Catching too general exception Exception (broad-exception-caught)
+************* Module app.translate
+app/translate.py:7:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/translate.py:15:8: W3101: Missing timeout argument for method 'requests.post' can cause your program to hang indefinitely (missing-timeout)
+app/translate.py:16:8: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+************* Module app.api.auth
+app/api/auth.py:13:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/api/auth.py:13:0: R1710: Either all return statements in a function should return an expression, or none of them should. (inconsistent-return-statements)
+app/api/auth.py:20:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/api/auth.py:25:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/api/auth.py:30:0: C0116: Missing function or method docstring (missing-function-docstring)
+************* Module app.api.errors
+app/api/errors.py:7:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/api/errors.py:14:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/api/errors.py:19:0: C0116: Missing function or method docstring (missing-function-docstring)
+************* Module app.api.tokens
+app/api/tokens.py:9:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/api/tokens.py:17:0: C0116: Missing function or method docstring (missing-function-docstring)
+************* Module app.api.users
+app/api/users.py:15:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/api/users.py:15:13: W0622: Redefining built-in 'id' (redefined-builtin)
+app/api/users.py:21:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/api/users.py:30:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/api/users.py:30:18: W0622: Redefining built-in 'id' (redefined-builtin)
+app/api/users.py:40:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/api/users.py:40:18: W0622: Redefining built-in 'id' (redefined-builtin)
+app/api/users.py:68:16: W0622: Redefining built-in 'id' (redefined-builtin)
+************* Module app.api
+app/api/__init__.py:7:0: C0413: Import "from app.api import users, errors, tokens" should be placed at the top of the module (wrong-import-position)
+************* Module app.auth.email
+app/auth/email.py:7:0: C0116: Missing function or method docstring (missing-function-docstring)
+************* Module app.auth.forms
+app/auth/forms.py:11:0: C0115: Missing class docstring (missing-class-docstring)
+app/auth/forms.py:18:0: C0115: Missing class docstring (missing-class-docstring)
+app/auth/forms.py:27:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/auth/forms.py:33:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/auth/forms.py:40:0: C0115: Missing class docstring (missing-class-docstring)
+app/auth/forms.py:45:0: C0115: Missing class docstring (missing-class-docstring)
+************* Module app.auth.routes
+app/auth/routes.py:20:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/auth/routes.py:44:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/auth/routes.py:50:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/auth/routes.py:66:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/auth/routes.py:83:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/auth/routes.py:3:0: C0411: standard import "urllib.parse.urlsplit" should be placed before third party import "flask.render_template" (wrong-import-order)
+************* Module app.auth
+app/auth/__init__.py:6:0: C0413: Import "from app.auth import routes" should be placed at the top of the module (wrong-import-position)
+************* Module app.errors.handlers
+app/errors/handlers.py:8:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/errors/handlers.py:14:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/errors/handlers.py:14:20: W0613: Unused argument 'error' (unused-argument)
+app/errors/handlers.py:21:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/errors/handlers.py:21:19: W0613: Unused argument 'error' (unused-argument)
+************* Module app.errors
+app/errors/__init__.py:6:0: C0413: Import "from app.errors import handlers" should be placed at the top of the module (wrong-import-position)
+************* Module app.main.forms
+app/main/forms.py:12:0: C0115: Missing class docstring (missing-class-docstring)
+app/main/forms.py:22:4: C0116: Missing function or method docstring (missing-function-docstring)
+app/main/forms.py:30:0: C0115: Missing class docstring (missing-class-docstring)
+app/main/forms.py:34:0: C0115: Missing class docstring (missing-class-docstring)
+app/main/forms.py:40:0: C0115: Missing class docstring (missing-class-docstring)
+app/main/forms.py:48:8: R1725: Consider using Python 3 style super() without arguments (super-with-arguments)
+app/main/forms.py:51:0: C0115: Missing class docstring (missing-class-docstring)
+************* Module app.main.routes
+app/main/routes.py:23:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/main/routes.py:34:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/main/routes.py:62:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/main/routes.py:79:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/main/routes.py:80:4: W0621: Redefining name 'user' from outer scope (line 79) (redefined-outer-name)
+app/main/routes.py:97:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/main/routes.py:98:4: W0621: Redefining name 'user' from outer scope (line 79) (redefined-outer-name)
+app/main/routes.py:105:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/main/routes.py:107:4: R1705: Unnecessary "elif" after "return", replace only that "elif" with "if" (no-else-return)
+app/main/routes.py:122:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/main/routes.py:125:8: W0621: Redefining name 'user' from outer scope (line 79) (redefined-outer-name)
+app/main/routes.py:124:4: R1705: Unnecessary "else" after "return", remove the "else" and de-indent the code inside it (no-else-return)
+app/main/routes.py:143:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/main/routes.py:146:8: W0621: Redefining name 'user' from outer scope (line 79) (redefined-outer-name)
+app/main/routes.py:145:4: R1705: Unnecessary "else" after "return", remove the "else" and de-indent the code inside it (no-else-return)
+app/main/routes.py:164:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/main/routes.py:173:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/main/routes.py:189:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/main/routes.py:190:4: W0621: Redefining name 'user' from outer scope (line 79) (redefined-outer-name)
+app/main/routes.py:207:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/main/routes.py:214:4: W0621: Redefining name 'messages' from outer scope (line 207) (redefined-outer-name)
+app/main/routes.py:227:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/main/routes.py:238:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/main/routes.py:242:4: W0621: Redefining name 'notifications' from outer scope (line 238) (redefined-outer-name)
+************* Module app.main
+app/main/__init__.py:6:0: C0413: Import "from app.main import routes" should be placed at the top of the module (wrong-import-position)
+************* Module app.main.__init__
+app/main/__init__.py:1:0: R0401: Cyclic import (app -> app.auth -> app.auth.routes -> app.auth.email -> app.email) (cyclic-import)
+app/main/__init__.py:1:0: R0401: Cyclic import (app.auth -> app.auth.routes) (cyclic-import)
+app/main/__init__.py:1:0: R0401: Cyclic import (app.api -> app.api.errors) (cyclic-import)
+app/main/__init__.py:1:0: R0401: Cyclic import (app.main -> app.main.routes) (cyclic-import)
+app/main/__init__.py:1:0: R0401: Cyclic import (app.errors -> app.errors.handlers) (cyclic-import)
+app/main/__init__.py:1:0: R0401: Cyclic import (app -> app.auth -> app.auth.routes -> app.models) (cyclic-import)
+app/main/__init__.py:1:0: R0401: Cyclic import (app -> app.api -> app.api.tokens) (cyclic-import)
+app/main/__init__.py:1:0: R0401: Cyclic import (app.api -> app.api.tokens -> app.api.auth -> app.api.errors) (cyclic-import)
+app/main/__init__.py:1:0: R0401: Cyclic import (app.api -> app.api.users -> app.api.errors) (cyclic-import)
+app/main/__init__.py:1:0: R0401: Cyclic import (app -> app.auth -> app.auth.routes -> app.auth.forms -> app.models) (cyclic-import)
+app/main/__init__.py:1:0: R0401: Cyclic import (app -> app.errors -> app.errors.handlers -> app.api.errors -> app.api -> app.api.tokens) (cyclic-import)
+app/main/__init__.py:1:0: R0401: Cyclic import (app -> app.main -> app.main.routes -> app.main.forms -> app.models) (cyclic-import)
+app/main/__init__.py:1:0: R0401: Cyclic import (app -> app.main -> app.main.routes -> app.models) (cyclic-import)
+
+
+Report
+======
+795 statements analysed.
+
+Statistics by type
+------------------
+
++---------+-------+-----------+-----------+------------+---------+
+|type     |number |old number |difference |%documented |%badname |
++=========+=======+===========+===========+============+=========+
+|module   |22     |21         |+1.00      |100.00      |0.00     |
++---------+-------+-----------+-----------+------------+---------+
+|class    |16     |16         |=          |0.00        |0.00     |
++---------+-------+-----------+-----------+------------+---------+
+|method   |38     |38         |=          |13.16       |0.00     |
++---------+-------+-----------+-----------+------------+---------+
+|function |62     |53         |+9.00      |29.03       |0.00     |
++---------+-------+-----------+-----------+------------+---------+
+
+
+
+External dependencies
+---------------------
+::
+
+    app (app.api.auth,app.api.tokens,app.api.users,app.auth.forms,app.auth.routes,app.errors.handlers,app.main.forms,app.main.routes)
+      \-api 
+      | \-errors (app.errors.handlers)
+      \-email (app.auth.email)
+      \-models (app.api.auth,app.api.users,app.auth.forms,app.auth.routes,app.main.forms,app.main.routes)
+      \-translate (app.main.routes)
+    click (app.cli)
+    config (app)
+    elasticsearch (app)
+    flask (app,app.api,app.api.users,app.auth,app.auth.email,app.auth.routes,app.cli,app.email,app.errors,app.errors.handlers,app.main,app.main.forms,app.main.routes,app.models,app.search,app.tasks,app.translate)
+    flask_babel (app,app.auth.email,app.auth.forms,app.auth.routes,app.main.forms,app.main.routes,app.translate)
+    flask_httpauth (app.api.auth)
+    flask_login (app,app.auth.routes,app.main.routes,app.models)
+    flask_mail (app,app.email)
+    flask_migrate (app)
+    flask_moment (app)
+    flask_sqlalchemy (app)
+    flask_wtf (app.auth.forms,app.main.forms)
+      \-csrf (app)
+    jwt (app.models)
+    langdetect (app.main.routes)
+    redis (app,app.models)
+    requests (app.translate)
+    rq (app,app.models,app.tasks)
+    sqlalchemy (app.api.auth,app.api.users,app.auth.forms,app.auth.routes,app.main.forms,app.main.routes,app.models,app.tasks)
+      \-orm (app.models)
+    werkzeug 
+      \-exceptions (app.api.errors)
+      \-http (app.api.errors)
+      \-security (app.models)
+    wtforms (app.auth.forms,app.main.forms)
+      \-validators (app.auth.forms,app.main.forms)
+
+
+
+1377 lines have been analyzed
+
+Raw metrics
+-----------
+
++----------+-------+------+---------+-----------+
+|type      |number |%     |previous |difference |
++==========+=======+======+=========+===========+
+|code      |1064   |77.27 |NC       |NC         |
++----------+-------+------+---------+-----------+
+|docstring |80     |5.81  |NC       |NC         |
++----------+-------+------+---------+-----------+
+|comment   |3      |0.22  |NC       |NC         |
++----------+-------+------+---------+-----------+
+|empty     |230    |16.70 |NC       |NC         |
++----------+-------+------+---------+-----------+
+
+
+
+Duplication
+-----------
+
++-------------------------+------+---------+-----------+
+|                         |now   |previous |difference |
++=========================+======+=========+===========+
+|nb duplicated lines      |0     |0        |=          |
++-------------------------+------+---------+-----------+
+|percent duplicated lines |0.000 |0.000    |=          |
++-------------------------+------+---------+-----------+
+
+
+
+Messages by category
+--------------------
+
++-----------+-------+---------+-----------+
+|type       |number |previous |difference |
++===========+=======+=========+===========+
+|convention |110    |138      |-28.00     |
++-----------+-------+---------+-----------+
+|refactor   |26     |31       |-5.00      |
++-----------+-------+---------+-----------+
+|warning    |25     |26       |-1.00      |
++-----------+-------+---------+-----------+
+|error      |0      |0        |=          |
++-----------+-------+---------+-----------+
+
+
+
+% errors / warnings by module
+-----------------------------
+
++--------------------+------+--------+---------+-----------+
+|module              |error |warning |refactor |convention |
++====================+======+========+=========+===========+
+|app.models          |0.00  |28.00   |23.08    |38.18      |
++--------------------+------+--------+---------+-----------+
+|app.main.routes     |0.00  |28.00   |11.54    |12.73      |
++--------------------+------+--------+---------+-----------+
+|app.api.users       |0.00  |16.00   |0.00     |3.64       |
++--------------------+------+--------+---------+-----------+
+|app.errors.handlers |0.00  |8.00    |0.00     |2.73       |
++--------------------+------+--------+---------+-----------+
+|app.cli             |0.00  |8.00    |0.00     |0.00       |
++--------------------+------+--------+---------+-----------+
+|app.email           |0.00  |4.00    |7.69     |1.82       |
++--------------------+------+--------+---------+-----------+
+|app.translate       |0.00  |4.00    |0.00     |1.82       |
++--------------------+------+--------+---------+-----------+
+|app.tasks           |0.00  |4.00    |0.00     |0.91       |
++--------------------+------+--------+---------+-----------+
+|app.main.__init__   |0.00  |0.00    |50.00    |0.91       |
++--------------------+------+--------+---------+-----------+
+|app.main.forms      |0.00  |0.00    |3.85     |5.45       |
++--------------------+------+--------+---------+-----------+
+|app.api.auth        |0.00  |0.00    |3.85     |3.64       |
++--------------------+------+--------+---------+-----------+
+|app                 |0.00  |0.00    |0.00     |6.36       |
++--------------------+------+--------+---------+-----------+
+|app.auth.routes     |0.00  |0.00    |0.00     |5.45       |
++--------------------+------+--------+---------+-----------+
+|app.auth.forms      |0.00  |0.00    |0.00     |5.45       |
++--------------------+------+--------+---------+-----------+
+|app.search          |0.00  |0.00    |0.00     |2.73       |
++--------------------+------+--------+---------+-----------+
+|app.api.errors      |0.00  |0.00    |0.00     |2.73       |
++--------------------+------+--------+---------+-----------+
+|app.api.tokens      |0.00  |0.00    |0.00     |1.82       |
++--------------------+------+--------+---------+-----------+
+|app.errors.__init__ |0.00  |0.00    |0.00     |0.91       |
++--------------------+------+--------+---------+-----------+
+|app.auth.email      |0.00  |0.00    |0.00     |0.91       |
++--------------------+------+--------+---------+-----------+
+|app.auth.__init__   |0.00  |0.00    |0.00     |0.91       |
++--------------------+------+--------+---------+-----------+
+|app.api.__init__    |0.00  |0.00    |0.00     |0.91       |
++--------------------+------+--------+---------+-----------+
+
+
+
+Messages
+--------
+
++-------------------------------+------------+
+|message id                     |occurrences |
++===============================+============+
+|missing-function-docstring     |77          |
++-------------------------------+------------+
+|missing-class-docstring        |16          |
++-------------------------------+------------+
+|cyclic-import                  |13          |
++-------------------------------+------------+
+|redefined-outer-name           |7           |
++-------------------------------+------------+
+|redefined-builtin              |6           |
++-------------------------------+------------+
+|protected-access               |6           |
++-------------------------------+------------+
+|wrong-import-position          |5           |
++-------------------------------+------------+
+|import-outside-toplevel        |5           |
++-------------------------------+------------+
+|consider-using-f-string        |4           |
++-------------------------------+------------+
+|too-few-public-methods         |3           |
++-------------------------------+------------+
+|no-else-return                 |3           |
++-------------------------------+------------+
+|unused-argument                |2           |
++-------------------------------+------------+
+|inconsistent-return-statements |2           |
++-------------------------------+------------+
+|broad-exception-caught         |2           |
++-------------------------------+------------+
+|wrong-import-order             |1           |
++-------------------------------+------------+
+|useless-object-inheritance     |1           |
++-------------------------------+------------+
+|unnecessary-pass               |1           |
++-------------------------------+------------+
+|ungrouped-imports              |1           |
++-------------------------------+------------+
+|too-many-public-methods        |1           |
++-------------------------------+------------+
+|too-many-positional-arguments  |1           |
++-------------------------------+------------+
+|too-many-arguments             |1           |
++-------------------------------+------------+
+|super-with-arguments           |1           |
++-------------------------------+------------+
+|missing-timeout                |1           |
++-------------------------------+------------+
+|consider-using-enumerate       |1           |
++-------------------------------+------------+
+
+
+
+
+------------------------------------------------------------------
+Your code has been rated at 7.97/10 (previous run: 7.46/10, +0.51)
+

@@ -1,0 +1,37 @@
+# microblog @ 75f9656 | 2026-12-13 12:50 | Python 3.10.12 | radon 6.0.1 | flake8 7.4.1 | pylint 4.1.5
+
+$ radon cc app -s -n B
+app/models.py
+    M 42:4 SearchableMixin.after_commit - B (7)
+
+$ radon cc app/__init__.py app/logging_config.py app/api/users.py app/auth/routes.py -s
+app/__init__.py
+    F 34:0 create_app - A (3)
+    F 59:0 _init_services - A (2)
+    F 18:0 get_locale - A (1)
+    F 49:0 _init_extensions - A (1)
+    F 67:0 _register_blueprints - A (1)
+app/logging_config.py
+    F 19:0 _mail_handler - A (4)
+    F 10:0 configure_logging - A (2)
+    F 34:0 _stream_or_file_handler - A (2)
+app/api/users.py
+    F 49:0 create_user - A (4)
+    F 68:0 update_user - A (4)
+    F 90:0 _changes_to_taken_value - A (2)
+    F 15:0 get_user - A (1)
+    F 21:0 get_users - A (1)
+    F 30:0 get_followers - A (1)
+    F 40:0 get_following - A (1)
+    F 83:0 _value_taken - A (1)
+app/auth/routes.py
+    F 20:0 login - A (5)
+    F 66:0 reset_password_request - A (4)
+    F 83:0 reset_password - A (4)
+    F 35:0 _safe_next_page - A (3)
+    F 50:0 register - A (3)
+    F 44:0 logout - A (1)
+
+$ radon cc app -s -a | tail -2
+116 blocks (classes, functions, methods) analyzed.
+Average complexity: A (2.146551724137931)

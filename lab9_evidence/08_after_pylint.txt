@@ -1,0 +1,35 @@
+# microblog @ 75f9656 | 2026-12-13 12:50 | Python 3.10.12 | radon 6.0.1 | flake8 7.4.1 | pylint 4.1.5
+
+$ PYTHONHASHSEED=0 pylint app --score=y --reports=y
+(first 12 of 161 messages shown; full output in lab9_evidence/full/)
+app/__init__.py:69:4: C0415: Import outside toplevel (app.errors.bp) (import-outside-toplevel)
+app/__init__.py:70:4: C0415: Import outside toplevel (app.auth.bp) (import-outside-toplevel)
+app/__init__.py:71:4: C0415: Import outside toplevel (app.main.bp) (import-outside-toplevel)
+app/__init__.py:72:4: C0415: Import outside toplevel (app.cli.bp) (import-outside-toplevel)
+app/__init__.py:73:4: C0415: Import outside toplevel (app.api.bp) (import-outside-toplevel)
+app/__init__.py:83:0: C0413: Import "from app import models" should be placed at the top of the module (wrong-import-position)
+app/__init__.py:83:0: C0412: Imports from package app are not grouped (ungrouped-imports)
+app/cli.py:38:0: W0622: Redefining built-in 'compile' (redefined-builtin)
+app/cli.py:12:4: W0107: Unnecessary pass statement (unnecessary-pass)
+app/email.py:8:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/email.py:13:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/email.py:13:0: R0913: Too many arguments (7/5) (too-many-arguments)
+...
+
+Messages by category
+--------------------
+
++-----------+-------+---------+-----------+
+|type       |number |previous |difference |
++===========+=======+=========+===========+
+|convention |110    |138      |-28.00     |
++-----------+-------+---------+-----------+
+|refactor   |26     |31       |-5.00      |
++-----------+-------+---------+-----------+
+|warning    |25     |26       |-1.00      |
++-----------+-------+---------+-----------+
+|error      |0      |0        |=          |
++-----------+-------+---------+-----------+
+
+------------------------------------------------------------------
+Your code has been rated at 7.97/10 (previous run: 7.46/10, +0.51)
