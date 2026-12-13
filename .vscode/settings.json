@@ -1,0 +1,5 @@
+{
+  "editor.fontSize": 11,
+  "terminal.integrated.fontSize": 15,
+  "files.exclude": { "**/__pycache__": true }
+}
