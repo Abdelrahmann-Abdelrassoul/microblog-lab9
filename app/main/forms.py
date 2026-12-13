@@ -1,3 +1,4 @@
+"""WTForms used by the main blueprint views."""
 from flask import request
 from flask_wtf import FlaskForm
 from wtforms import StringField, SubmitField, TextAreaField

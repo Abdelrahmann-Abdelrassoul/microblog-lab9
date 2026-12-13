@@ -1,3 +1,4 @@
+"""Flask CLI commands for managing translations."""
 import os
 from flask import Blueprint
 import click

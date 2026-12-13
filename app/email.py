@@ -1,3 +1,4 @@
+"""Helpers that send e-mail asynchronously through Flask-Mail."""
 from threading import Thread
 from flask import current_app
 from flask_mail import Message

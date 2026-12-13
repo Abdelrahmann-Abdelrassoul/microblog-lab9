@@ -1,3 +1,4 @@
+"""HTTP basic and bearer-token authentication for the API."""
 import sqlalchemy as sa
 from flask_httpauth import HTTPBasicAuth, HTTPTokenAuth
 from app import db

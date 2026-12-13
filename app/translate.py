@@ -1,3 +1,4 @@
+"""Text translation through the Microsoft Translator API."""
 import requests
 from flask import current_app
 from flask_babel import _

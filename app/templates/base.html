@@ -100,7 +100,10 @@
           '<img src="{{ url_for('static', filename='loading.gif') }}">';
         const response = await fetch('/translate', {
           method: 'POST',
-          headers: {'Content-Type': 'application/json; charset=utf-8'},
+          headers: {
+            'Content-Type': 'application/json; charset=utf-8',
+            'X-CSRFToken': '{{ csrf_token() }}'
+          },
           body: JSON.stringify({
             text: document.getElementById(sourceElem).innerText,
             source_language: sourceLang,

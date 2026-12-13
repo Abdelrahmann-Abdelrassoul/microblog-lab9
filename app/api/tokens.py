@@ -1,3 +1,4 @@
+"""API endpoints that issue and revoke access tokens."""
 from app import db
 from app.api import bp
 from app.api.auth import basic_auth, token_auth

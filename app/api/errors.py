@@ -1,3 +1,4 @@
+"""JSON error responses for the API blueprint."""
 from werkzeug.http import HTTP_STATUS_CODES
 from werkzeug.exceptions import HTTPException
 from app.api import bp

@@ -1,3 +1,4 @@
+"""Thin wrapper around the Elasticsearch full-text index."""
 from flask import current_app
 
 
