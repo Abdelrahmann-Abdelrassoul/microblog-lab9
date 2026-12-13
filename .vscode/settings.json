@@ -1,5 +1,11 @@
 {
   "editor.fontSize": 16,
   "terminal.integrated.fontSize": 15,
-  "files.exclude": { "**/__pycache__": true }
+  "files.exclude": {
+    "**/__pycache__": true
+  },
+  "sonarlint.connectedMode.project": {
+    "connectionId": "abdelrahmann-abdelrassoul",
+    "projectKey": "abdelrahmann-abdelrassoul_microblog-lab9"
+  }
 }
